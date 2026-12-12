@@ -1,0 +1,21 @@
+# Hi, I'm Lina Bader
+
+I study **Intelligent Systems and Computer Engineering** at **Al-Aqsa University** in Palestine. I enjoy breaking problems into smaller steps and exploring different ways to solve them in Java and Python.
+
+## Programming languages
+
+![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24557A?style=for-the-badge&logo=python&logoColor=white)
+
+## Technical skills
+
+| Area | What I focus on |
+| --- | --- |
+| Object-oriented programming | Giving each class a clear responsibility |
+| Data structures | Choosing how to organize data based on how a program uses it |
+| Algorithms | Comparing solutions in terms of time and memory |
+| Problem solving | Breaking down a problem and checking edge cases |
+
+## Interests
+
+I'm interested in **artificial intelligence** and **software engineering**, especially how to make intelligent systems easier to understand, test, and maintain.
