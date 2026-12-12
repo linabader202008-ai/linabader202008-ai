@@ -4,6 +4,10 @@ I study **Intelligent Systems and Computer Engineering** at **Al-Aqsa University
 
 ## Featured Projects
 
+**[RescueLink](https://github.com/linabader202008-ai/rescuelink)** · Java
+
+A console prototype for coordinating relief requests, supplies and volunteers. [Follow a delivery](https://github.com/linabader202008-ai/rescuelink#follow-one-delivery) from the waiting queue to the archive and see how each handoff changes inventory.
+
 **[Campus Directory](https://github.com/linabader202008-ai/campus-directory)** · Java
 
 A university building directory built with a binary search tree. The [illustrated example](https://github.com/linabader202008-ai/campus-directory#what-happens-when-the-root-is-removed) shows how the tree stays ordered when its root is deleted.
