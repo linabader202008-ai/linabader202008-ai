@@ -8,6 +8,10 @@ I study **Intelligent Systems and Computer Engineering** at **Al-Aqsa University
 
 A university building directory built with a binary search tree. The [illustrated example](https://github.com/linabader202008-ai/campus-directory#what-happens-when-the-root-is-removed) shows how the tree stays ordered when its root is deleted.
 
+**[Student Service Center](https://github.com/linabader202008-ai/student-service-center)** · Java
+
+A campus request manager with custom queues, a deque and a history stack. The [undo example](https://github.com/linabader202008-ai/student-service-center#how-undo-preserves-priority) shows how a restored request keeps its place among equally urgent requests.
+
 ## Programming languages
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
