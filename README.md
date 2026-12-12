@@ -8,6 +8,10 @@ I study **Intelligent Systems and Computer Engineering** at **Al-Aqsa University
 
 A console prototype for coordinating relief requests, supplies and volunteers. [Follow a delivery](https://github.com/linabader202008-ai/rescuelink#follow-one-delivery) from the waiting queue to the archive and see how each handoff changes inventory.
 
+**[Smart Study Planner](https://github.com/linabader202008-ai/smart-study-planner)** · Python
+
+A console planner that schedules study time around exams and tracks progress. The [three-day example](https://github.com/linabader202008-ai/smart-study-planner#a-three-day-example) shows what happens when daily study time drops from an hour to 40 minutes.
+
 **[Campus Directory](https://github.com/linabader202008-ai/campus-directory)** · Java
 
 A university building directory built with a binary search tree. The [illustrated example](https://github.com/linabader202008-ai/campus-directory#what-happens-when-the-root-is-removed) shows how the tree stays ordered when its root is deleted.
