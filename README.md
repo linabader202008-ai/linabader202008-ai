@@ -12,6 +12,10 @@ A university building directory built with a binary search tree. The [illustrate
 
 A campus request manager with custom queues, a deque and a history stack. The [undo example](https://github.com/linabader202008-ai/student-service-center#how-undo-preserves-priority) shows how a restored request keeps its place among equally urgent requests.
 
+**[Student Grades Manager](https://github.com/linabader202008-ai/student-grades-manager)** · Java
+
+A grade tracker built with arrays and a custom bag. The [sample session](https://github.com/linabader202008-ai/student-grades-manager#when-two-students-share-a-grade) shows why removing one student should leave another student's identical score intact.
+
 ## Programming languages
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
