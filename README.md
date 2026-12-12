@@ -2,6 +2,12 @@
 
 I study **Intelligent Systems and Computer Engineering** at **Al-Aqsa University** in Palestine. I enjoy breaking problems into smaller steps and exploring different ways to solve them in Java and Python.
 
+## Featured Projects
+
+**[Campus Directory](https://github.com/linabader202008-ai/campus-directory)** · Java
+
+A university building directory built with a binary search tree. The [illustrated example](https://github.com/linabader202008-ai/campus-directory#what-happens-when-the-root-is-removed) shows how the tree stays ordered when its root is deleted.
+
 ## Programming languages
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
