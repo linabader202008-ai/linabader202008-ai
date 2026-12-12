@@ -24,6 +24,12 @@ A campus request manager with custom queues, a deque and a history stack. The [u
 
 A grade tracker built with arrays and a custom bag. The [sample session](https://github.com/linabader202008-ai/student-grades-manager#when-two-students-share-a-grade) shows why removing one student should leave another student's identical score intact.
 
+## Open-source practice
+
+**[FixedPriorityQueue · View the changes](https://github.com/linabader202008-ai/python-priority-queue/commit/6b6e7aa561f65a8a2794ff0159866fb2ed5e9e47)** · Python
+
+This AI-assisted exercise in a fork of [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) fixes negative priority handling and adds `peek()` to preview the next task. The new doctests check invalid priorities, empty queues and arrival order for ties.
+
 ## Programming languages
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
